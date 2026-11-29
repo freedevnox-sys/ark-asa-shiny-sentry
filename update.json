@@ -1,12 +1,12 @@
 {
-  "version": "1.3.38",
-  "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/V1.3.38/ARK_ASA_Shiny_Sentry.exe",
-  "sha256": "cadc25a5c094e98ee8c467139ba06838b89b8376690911990285306c01b82c32",
-  "notes": "Recherche d’une tribu retirée des cartes des recensements.",
+  "version": "1.3.39",
+  "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/V1.3.39/ARK_ASA_Shiny_Sentry.exe",
+  "sha256": "f1830b711b34d7871504d36e3727cfd4ff999daf684b10d6bafeef4af743d4a9",
+  "notes": "Nouveau type Shiny Horned (mod du 29 novembre) reconnu.",
   "android": {
-    "version": "1.1.35",
-    "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/A1.1.35/ShinySentry-1.1.35.apk",
-    "sha256": "a0896b7a4d01b829155c86b7664a1cddbb6c9b567979cfb8ed4793b342e44c67",
-    "notes": "Recherche d’une tribu retirée des cartes des recensements."
+    "version": "1.1.36",
+    "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/A1.1.36/ShinySentry-1.1.36.apk",
+    "sha256": "968ad928e3973a4235b792c28d11e90823c827228a9f1074f8c7586aeee78e85",
+    "notes": "Nouveau type Shiny Horned (mod du 29 novembre) reconnu."
   }
 }
