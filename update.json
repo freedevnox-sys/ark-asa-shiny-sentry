@@ -1,12 +1,12 @@
 {
-  "version": "1.3.39",
-  "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/V1.3.39/ARK_ASA_Shiny_Sentry.exe",
-  "sha256": "f1830b711b34d7871504d36e3727cfd4ff999daf684b10d6bafeef4af743d4a9",
-  "notes": "Nouveau type Shiny Horned (mod du 29 novembre) reconnu.",
+  "version": "1.3.40",
+  "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/V1.3.40/ARK_ASA_Shiny_Sentry.exe",
+  "sha256": "a506f106669de9085abb4d74625cd258f26d4e9c9e72fe7ada421bb0b368f829",
+  "notes": "Dragontopia : liste des dinos à jour dès qu'Obelisk change, bouton pour ajouter les dragons au filtre, fiches taming des 9 dragons manquants.",
   "android": {
-    "version": "1.1.36",
-    "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/A1.1.36/ShinySentry-1.1.36.apk",
-    "sha256": "968ad928e3973a4235b792c28d11e90823c827228a9f1074f8c7586aeee78e85",
-    "notes": "Nouveau type Shiny Horned (mod du 29 novembre) reconnu."
+    "version": "1.1.37",
+    "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/A1.1.37/ShinySentry-1.1.37.apk",
+    "sha256": "7726abf473275124284c0bd8e60fdf531d0654af959ec99b6e5702f541fd5a25",
+    "notes": "Dragontopia : liste des dinos à jour dès qu'Obelisk change, bouton pour ajouter les dragons au filtre, fiches taming des 9 dragons manquants."
   }
 }
