@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "maj": "2026-11-29",
+  "maj": "2026-12-23",
   "note": "Types, couleurs et créatures ajoutés sans nouvelle version de Shiny Sentry. Types : PC 1.3.32+ / Android 1.1.29+. Créatures (absentes d'Obelisk, ajoutées si leur mod est dans la liste des dinos) : PC 1.3.33+ / Android 1.1.30+.",
   "types": {
     "Obscure": {
@@ -38,6 +38,30 @@
     "S-Titanoscorpius": {
       "mod": "912815",
       "ajout": "S-Dino Variants, 17 novembre 2026"
+    },
+    "S-Khoron": {
+      "mod": "912815",
+      "ajout": "S-Dino Variants, 21 décembre 2026"
+    },
+    "S-Qilin": {
+      "mod": "912815",
+      "ajout": "S-Dino Variants, 21 décembre 2026"
+    },
+    "S-Zuffin": {
+      "mod": "912815",
+      "ajout": "S-Dino Variants, 21 décembre 2026"
+    },
+    "S-Xeranox": {
+      "mod": "912815",
+      "ajout": "S-Dino Variants, 21 décembre 2026"
+    },
+    "S-Umbra": {
+      "mod": "912815",
+      "ajout": "S-Dino Variants, 21 décembre 2026"
+    },
+    "S-Lumina": {
+      "mod": "912815",
+      "ajout": "S-Dino Variants, 21 décembre 2026"
     }
   }
 }
