@@ -1,8 +1,8 @@
 {
-  "version": "1.3.43",
-  "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/V1.3.43/ARK_ASA_Shiny_Sentry.exe",
-  "sha256": "8640bd1d83846e0655fbcdf5c1227da79f1955e30fe9624bf4efa870475811a6",
-  "notes": "Les cartes des recensements se mettent de nouveau à jour. Depuis la 1.3.42 : heures du widget de Noël gardées quand L'indic arrête de mettre à jour le salon.",
+  "version": "1.3.44",
+  "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/V1.3.44/ARK_ASA_Shiny_Sentry.exe",
+  "sha256": "ec1253f2f6dc3cc192baf39e975172183c5ff5cbfd8ab12c9bd747b8c80b8646",
+  "notes": "Moins de chutes de FPS dans ARK : le navigateur de l'appli ne redessine plus Discord sans arrêt derrière le jeu.",
   "android": {
     "version": "1.1.38",
     "url": "https://github.com/freedevnox-sys/ark-asa-shiny-sentry/releases/download/A1.1.38/ShinySentry-1.1.38.apk",
